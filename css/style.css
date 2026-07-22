@@ -3,16 +3,32 @@
 botoes
 cores de textos*/
 
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+}
+
 :root{
     --background-primary-color: #FFFFFF;
     --background-secondary-color: #F5F5F5;
     --background-tertiary-color: #000000;
 
-    --button-primary-color: #8F0101;
-    --button-secondary-color: #B81515;
+    --primary-color: #8F0101;
+    --secondary-color: #B81515;
 
     --text-primary-color: #222222;
     --text-secondary-color: #FFFFFF;
+
+
+     --title-weight: 700;
+     --text-weight: 400;
+     --menu-text-weight: 500;
+    /*menu 500
+    #footer 400
+    #cards:400 700*/
+    
 }
 
 /*css reset*/
@@ -24,4 +40,6 @@ body,image,p,fieldset,legend,input,select,textarea,button {
 
 h1{
    color: var(--text-primary-color);
+   font-family: 'Montserrat', sans-serif;
+   font-weight: var(--title-weight);
 }
